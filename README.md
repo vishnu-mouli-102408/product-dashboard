@@ -1,36 +1,55 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Product Dashboard
 
-## Getting Started
+A simple product management dashboard built with Next.js and React Query.
 
-First, run the development server:
+## What it does
+
+- View products in a table (or cards on mobile)
+- Add new products
+- Edit existing products
+- Delete products
+- Search products by name
+- Filter by category
+- Pagination
+
+## Tech Stack
+
+- **Next.js 15** - React framework
+- **React Query** - For API calls and caching
+- **shadcn/ui** - UI components
+- **TailwindCSS** - Styling
+- **TypeScript** - Type safety
+- **DummyJSON API** - Fake product data
+
+## How to run
+
+1. Clone the repo
+
+```bash
+git clone https://github.com/vishnu-mouli-102408/product-dashboard
+cd product-dashboard
+```
+
+2. Install packages
+
+```bash
+npm install
+```
+
+3. Start the app
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+4. Open http://localhost:3000
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Features
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **Responsive** - Works on desktop and mobile
+- **Search** - Type to search products
+- **Filter** - Filter by product category
+- **Add/Edit** - Forms with validation
+- **Delete** - Click delete button
+- **Pagination** - Navigate through pages
+- **Loading states** - Shows skeletons while loading
